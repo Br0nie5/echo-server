@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The image is built on Node.js 26.14.0, instead of 26.13.1.
+- The dependencies are updated to their latest compatible versions.
+
+### Security
+
+- The dependencies with known vulnerabilities are updated: `glob` and `minimatch`, which `@fastify/static` lists the files of the frontend with, and `cross-spawn`, which only the development tools use.
+
 ## [2.1.1] - 2026-11-16
 
 ### Fixed
