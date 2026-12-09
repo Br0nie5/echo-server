@@ -193,7 +193,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
           class="MuiBox-root css-3e2rqj"
         >
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -204,7 +204,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -215,7 +215,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -226,7 +226,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -256,7 +256,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                 >
                   <input
                     aria-invalid="false"
-                    class="MuiInputBase-input MuiOutlinedInput-input css-j3jqhj-MuiInputBase-input-MuiOutlinedInput-input"
+                    class="MuiInputBase-input MuiOutlinedInput-input css-s6mrsj-MuiInputBase-input-MuiOutlinedInput-input"
                     id="_r_4_"
                     placeholder="Search… (e.g. jobId:123 message:"disk full")"
                     type="text"
@@ -267,7 +267,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                     class="MuiOutlinedInput-notchedOutline css-vy4cj6-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"
                   >
                     <legend
-                      class="css-1nf2c5d-MuiNotchedOutlined-root"
+                      class="css-s5whni-MuiNotchedOutlined-root"
                     >
                       <span
                         aria-hidden="true"
@@ -313,7 +313,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_6_-content"
                 aria-expanded="true"
-                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_6_-header"
                 tabindex="0"
                 type="button"
@@ -379,7 +379,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_7_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_7_-header"
                                 tabindex="0"
                                 type="button"
@@ -448,7 +448,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_8_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_8_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -566,7 +566,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_9_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_9_-header"
                                 tabindex="0"
                                 type="button"
@@ -635,7 +635,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_a_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_a_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -753,7 +753,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_b_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_b_-header"
                                 tabindex="0"
                                 type="button"
@@ -822,7 +822,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_c_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_c_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -929,7 +929,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_d_-content"
                 aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_d_-header"
                 tabindex="0"
                 type="button"
@@ -998,7 +998,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_e_-content"
                 aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_e_-header"
                 tabindex="0"
                 type="button"
@@ -1253,7 +1253,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
           class="MuiBox-root css-3e2rqj"
         >
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -1264,7 +1264,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -1275,7 +1275,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -1286,7 +1286,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
             </span>
           </div>
           <div
-            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-homzwb-MuiButtonBase-root-MuiChip-root"
+            class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable css-1aoym4u-MuiButtonBase-root-MuiChip-root"
             role="button"
             tabindex="0"
           >
@@ -1316,7 +1316,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                 >
                   <input
                     aria-invalid="false"
-                    class="MuiInputBase-input MuiOutlinedInput-input css-j3jqhj-MuiInputBase-input-MuiOutlinedInput-input"
+                    class="MuiInputBase-input MuiOutlinedInput-input css-s6mrsj-MuiInputBase-input-MuiOutlinedInput-input"
                     id="_r_4_"
                     placeholder="Search… (e.g. jobId:123 message:"disk full")"
                     type="text"
@@ -1327,7 +1327,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                     class="MuiOutlinedInput-notchedOutline css-vy4cj6-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"
                   >
                     <legend
-                      class="css-1nf2c5d-MuiNotchedOutlined-root"
+                      class="css-s5whni-MuiNotchedOutlined-root"
                     >
                       <span
                         aria-hidden="true"
@@ -1373,7 +1373,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_6_-content"
                 aria-expanded="true"
-                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_6_-header"
                 tabindex="0"
                 type="button"
@@ -1439,7 +1439,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_7_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-ol0kdg-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-zik9n9-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_7_-header"
                                 tabindex="0"
                                 type="button"
@@ -1508,7 +1508,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_8_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_8_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -1626,7 +1626,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_9_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-ol0kdg-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-zik9n9-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_9_-header"
                                 tabindex="0"
                                 type="button"
@@ -1695,7 +1695,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_a_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_a_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -1813,7 +1813,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                               <button
                                 aria-controls="_r_b_-content"
                                 aria-expanded="true"
-                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-ol0kdg-MuiButtonBase-root-MuiAccordionSummary-root"
+                                class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-zik9n9-MuiButtonBase-root-MuiAccordionSummary-root"
                                 id="_r_b_-header"
                                 tabindex="0"
                                 type="button"
@@ -1882,7 +1882,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
                                                 <button
                                                   aria-controls="_r_c_-content"
                                                   aria-expanded="true"
-                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                                                  class="MuiButtonBase-root MuiAccordionSummary-root Mui-expanded MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                                                   id="_r_c_-header"
                                                   tabindex="0"
                                                   type="button"
@@ -1989,7 +1989,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_d_-content"
                 aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_d_-header"
                 tabindex="0"
                 type="button"
@@ -2058,7 +2058,7 @@ exports[`LogsScreen > Displaying the logs > Should display the logs of the last 
               <button
                 aria-controls="_r_e_-content"
                 aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-1wdw36k-MuiButtonBase-root-MuiAccordionSummary-root"
+                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-10flhlk-MuiButtonBase-root-MuiAccordionSummary-root"
                 id="_r_e_-header"
                 tabindex="0"
                 type="button"

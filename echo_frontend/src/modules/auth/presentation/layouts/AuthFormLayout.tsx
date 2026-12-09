@@ -7,7 +7,8 @@ import {
   Alert,
   useTheme
 } from '@mui/material'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import { useAppTranslation } from '../../../../shared/i18n/useAppTranslation'
 import { useAuthForm } from '../hooks/useAuthForm'

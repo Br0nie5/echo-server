@@ -10,7 +10,8 @@ import {
   TextField,
   useTheme
 } from '@mui/material'
-import React, { memo, useState } from 'react'
+import type React from 'react'
+import { memo, useState } from 'react'
 
 import { useSearchBar } from '../hooks/useSearchBar'
 import { useWindowSize } from '../hooks/useWindowSize'
