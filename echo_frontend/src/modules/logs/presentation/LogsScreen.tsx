@@ -1,4 +1,5 @@
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import { useScreenTitle } from '../../../shared/hooks/useScreenTitle'
 import { useAppTranslation } from '../../../shared/i18n/useAppTranslation'

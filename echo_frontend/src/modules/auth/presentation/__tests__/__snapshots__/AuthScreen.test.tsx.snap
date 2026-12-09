@@ -40,7 +40,7 @@ exports[`AuthScreen > Should display the login form to the user who is not logge
           <input
             aria-invalid="false"
             autocomplete="username"
-            class="MuiInputBase-input MuiOutlinedInput-input css-j3jqhj-MuiInputBase-input-MuiOutlinedInput-input"
+            class="MuiInputBase-input MuiOutlinedInput-input css-s6mrsj-MuiInputBase-input-MuiOutlinedInput-input"
             id="_r_1_"
             type="text"
             value=""
@@ -76,7 +76,7 @@ exports[`AuthScreen > Should display the login form to the user who is not logge
           <input
             aria-invalid="false"
             autocomplete="current-password"
-            class="MuiInputBase-input MuiOutlinedInput-input css-j3jqhj-MuiInputBase-input-MuiOutlinedInput-input"
+            class="MuiInputBase-input MuiOutlinedInput-input css-s6mrsj-MuiInputBase-input-MuiOutlinedInput-input"
             id="_r_2_"
             type="password"
             value=""

@@ -1,6 +1,7 @@
 import { DatePicker } from '@mui/x-date-pickers'
 import dayjs from 'dayjs'
-import React, { memo, useState } from 'react'
+import type React from 'react'
+import { memo, useState } from 'react'
 
 import type { ControlledState } from '../types/controlledState'
 

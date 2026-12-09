@@ -1,4 +1,4 @@
-import React from 'react'
+import type React from 'react'
 
 import { AppProviders } from './initializers/AppProviders'
 import { AppRouter } from './initializers/navigation/AppRouter'

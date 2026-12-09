@@ -1,6 +1,7 @@
 import type { Log } from '@echo/utilities'
 import { Card, CardContent, Typography, useTheme } from '@mui/material'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import { formatDateTime } from '../../../../shared/utils/formatDates'
 

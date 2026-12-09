@@ -1,5 +1,6 @@
 import { Box, Typography } from '@mui/material'
-import React, { memo, useEffect } from 'react'
+import type React from 'react'
+import { memo, useEffect } from 'react'
 
 import { useAppTranslation } from '../../../../shared/i18n/useAppTranslation'
 import { useRedirectionOnAuth } from '../hooks/useRedirectionOnAuth'
