@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-09
+
 ### Changed
 
 - The image is built on Node.js 26.14.0, instead of 26.13.1.
@@ -169,7 +171,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial release.
 
-[Unreleased]: https://github.com/br0nie5/echo-server/compare/2.1.1...HEAD
+[Unreleased]: https://github.com/br0nie5/echo-server/compare/2.1.2...HEAD
+[2.1.2]: https://github.com/br0nie5/echo-server/compare/2.1.1...2.1.2
 [2.1.1]: https://github.com/br0nie5/echo-server/compare/2.1.0...2.1.1
 [2.1.0]: https://github.com/br0nie5/echo-server/compare/2.0.2...2.1.0
 [2.0.2]: https://github.com/br0nie5/echo-server/compare/2.0.1...2.0.2
