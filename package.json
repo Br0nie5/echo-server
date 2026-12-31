@@ -51,7 +51,7 @@
     "typescript-eslint": "^8.75.0"
   },
   "overrides": {
-    "minimatch": "^11.0.12",
+    "minimatch": "^11.0.33",
     "eslint-plugin-import": {
       "eslint": "$eslint"
     },
