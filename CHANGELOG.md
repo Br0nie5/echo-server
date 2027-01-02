@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The image is built on Node.js 26.15.1, instead of 26.14.0.
+- The dependencies are updated to their latest compatible versions.
+
+### Security
+
+- `minimatch`, which has known vulnerabilities, is updated.
+
 ## [2.1.2] - 2026-12-09
 
 ### Changed
